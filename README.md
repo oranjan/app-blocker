@@ -27,6 +27,16 @@ On first launch, grant two one‑time permissions from the home screen:
 
 That's it — protection then stays on automatically.
 
+### ⚠️ Permission toggle greyed out? ("Restricted setting")
+
+Because the app is **sideloaded** (installed from an APK, not the Play Store), Android 13+ blocks these permissions by default — the toggle appears greyed out and reads *"Controlled by restricted setting."* To unlock it:
+
+1. Open **Settings → Apps → ranjan's blocker** (or long‑press the app icon → **App info**).
+2. Tap the **⋮ three‑dot menu** in the top‑right → **Allow restricted settings**.
+3. Confirm with your PIN / fingerprint if asked.
+
+Now go back and the **Usage access** and **Display over other apps** toggles can be switched on normally. (Doing this once unlocks both.)
+
 ## Install (sideload)
 
 1. Open the **[download link](https://github.com/oranjan/app-blocker/raw/main/app-blocker.apk)** on your Android phone.
