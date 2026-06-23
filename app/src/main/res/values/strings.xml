@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ranjan\'s blocker</string>
+    <string name="accessibility_service_description">ranjan\'s blocker needs this to see which app is open so it can close the apps you chose to block. It works fully offline — it has no internet permission and never collects or sends any of your data. We don\'t care about your data.</string>
+</resources>
