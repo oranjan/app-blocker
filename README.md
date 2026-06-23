@@ -29,7 +29,11 @@ That's it — protection then stays on automatically.
 
 ### ⚠️ Permission toggle greyed out? ("Restricted setting")
 
-Because the app is **sideloaded** (installed from an APK, not the Play Store), Android 13+ blocks these permissions by default — the toggle appears greyed out and reads *"Controlled by restricted setting."* To unlock it:
+Because the app is **sideloaded** (installed from an APK, not the Play Store), Android 13+ blocks these permissions by default — the toggle appears greyed out and reads *"Controlled by restricted setting"*:
+
+<img src="docs/restricted-setting.png" alt="Greyed-out permission toggle: Controlled by restricted setting" width="300" />
+
+To unlock it:
 
 1. Open **Settings → Apps → ranjan's blocker** (or long‑press the app icon → **App info**).
 2. Tap the **⋮ three‑dot menu** in the top‑right → **Allow restricted settings**.
